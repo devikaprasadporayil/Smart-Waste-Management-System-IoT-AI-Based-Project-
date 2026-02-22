@@ -63,10 +63,9 @@ This project aims to promote **smart waste handling**, reduce human involvement,
 ## ⚙️ Installation & Setup
 
 ### 1️⃣ Clone the Repository
-
-```bash
-git clone https://github.com/https://github.com/sqwieodsjn/smart-waste-management-system.git
-cd smart-waste-management-system
+```
+git clone https://github.com/devikaprasadporayil/Smart-Waste-Management-System-IoT-AI-Based-Project-.git
+cd Smart-Waste-Management-System-IoT-AI-Based-Project-
 ```
 
 ### 2️⃣ Install Dependencies
@@ -75,12 +74,21 @@ cd smart-waste-management-system
 pip install -r requirements.txt
 ```
 
-### 3️⃣ Connect Hardware
+### 3️⃣ Download Model Weights
+
+Due to GitHub file size limitations, trained YOLOv8 weights are hosted externally.
+
+- `best.pt`: https://drive.google.com/file/d/1aFNctfaVsP1YaKyfFJtNn2EPyQAZ52Yd/view?usp=sharing
+- `best (6).pt`: https://drive.google.com/file/d/18zdVlE6sprxxMpvMgVLizGw5Gqc1PoJg/view?usp=sharing
+
+Download the required weight file and place it inside the project directory before running the system.
+
+### 4️⃣ Connect Hardware
 
 * Connect sensors and motors to the Jetson Nano GPIO pins.
 * Ensure camera modules are properly configured.
 
-### 4️⃣ Run the System
+### 5️⃣ Run the System
 
 ```bash
 python main.py
